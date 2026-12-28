@@ -11,10 +11,10 @@ database_name = "alpha-mail"
 database_id = "b7a56fbf-ca75-487d-82c1-f2a652d439ac"
 
 [vars]
-DISCORD_CLIENT_ID = "PASTE"
-DISCORD_GUILD_ID = "PASTE"
+DISCORD_CLIENT_ID = "1586941825875312682"
+DISCORD_GUILD_ID = "1309234798698434680"
 # Role IDs, comma separated if more than one
-EMPLOYEE_ROLE_IDS = "PASTE"
-MANAGER_ROLE_IDS = "PASTE"
+EMPLOYEE_ROLE_IDS = "1374268392013299783"
+MANAGER_ROLE_IDS = "1451411070169251994"
 # Used to decide which day it is for weekly payments
 TIMEZONE = "America/Winnipeg"
