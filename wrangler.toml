@@ -8,7 +8,7 @@ directory = "./public"
 [[d1_databases]]
 binding = "DB"
 database_name = "alpha-mail"
-database_id = "PASTE_YOUR_DATABASE_ID_HERE"
+database_id = "b7a56fbf-ca75-487d-82c1-f2a652d439ac"
 
 [vars]
 DISCORD_CLIENT_ID = "PASTE"
